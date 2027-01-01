@@ -2,35 +2,31 @@
 
 # 🛒 Comparador de Preços
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-b8860b?style=for-the-badge&logo=javascript&logoColor=white) ![HTML e CSS](https://img.shields.io/badge/HTML%20%26%20CSS-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232a?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 
 </div>
 
 ## Para que serve
-Mostrar em qual loja cada produto está mais barato.
+Aplicativo de celular que mostra em qual loja cada produto está mais barato. Os dados ficam guardados no próprio aparelho.
 
-## Aplicativo
-O aplicativo em React Native (Expo) fica em `mobile/` e usa a API `public/api.php`.
-
+## Como rodar
 ```
-cd public && php -S 0.0.0.0:8000      # servidor, na sua rede
-cd mobile && cp env.exemplo .env      # coloque o IP do computador
-npm install && npx expo start         # abra com o Expo Go
+npm install
+npx expo start
 ```
+Abra com o aplicativo Expo Go no celular.
 
 ## Padrão do projeto
-**Estruturado (uma página para cada função)**
+**Telas + hooks + armazenamento**
 
 ```
-public/      páginas e arquivos do site
-includes/    conexão e funções comuns
-database/    script do banco
-bin/         criação do administrador
+src/screens/    telas
+src/hooks/      lógica da comparação
+src/storage/    dados no aparelho
 ```
 
 ## Tecnologias
-- React Native (Expo)
-PHP, MySQL, JavaScript, HTML e CSS.
+React Native, TypeScript, Expo e AsyncStorage.
 
 ---
 
