@@ -9,6 +9,15 @@
 ## Para que serve
 Mostrar em qual loja cada produto está mais barato.
 
+## Aplicativo
+O aplicativo em React Native (Expo) fica em `mobile/` e usa a API `public/api.php`.
+
+```
+cd public && php -S 0.0.0.0:8000      # servidor, na sua rede
+cd mobile && cp env.exemplo .env      # coloque o IP do computador
+npm install && npx expo start         # abra com o Expo Go
+```
+
 ## Padrão do projeto
 **Estruturado (uma página para cada função)**
 
@@ -20,6 +29,7 @@ bin/         criação do administrador
 ```
 
 ## Tecnologias
+- React Native (Expo)
 PHP, MySQL, JavaScript, HTML e CSS.
 
 ---
